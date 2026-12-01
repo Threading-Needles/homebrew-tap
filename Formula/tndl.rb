@@ -1,28 +1,28 @@
 class Tndl < Formula
   desc "Threading Needles platform CLI and MCP bridge"
   homepage "https://tndl.ai"
-  version "0.1.81"
+  version "0.1.82"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.81/tndl-0.1.81-aarch64-apple-darwin.tar.gz"
-      sha256 "86258ce6687f528d172758080d8d1c529d30a8620e3be61809435561c6958a51"
+      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.82/tndl-0.1.82-aarch64-apple-darwin.tar.gz"
+      sha256 "2d6131c24e476fa3b4ee6db6f7f0a8e1c957be655316976e33821f49e48bea9c"
     end
     on_intel do
-      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.81/tndl-0.1.81-x86_64-apple-darwin.tar.gz"
-      sha256 "b8f12bc57159c8ed226048586329c743a8296efd72bb548935d5d50a2b2c9fa7"
+      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.82/tndl-0.1.82-x86_64-apple-darwin.tar.gz"
+      sha256 "227daeca75bfecb5359e5a1f7d83e2aba798b058e88d2e6d41b15ea4616c1b5d"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.81/tndl-0.1.81-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "30cf4e9b80c7b07011eb0e5855d9f4a330e4c922f5d90c0105bf72f70437b834"
+      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.82/tndl-0.1.82-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d9badd584b9d62251ca447310e4ec477d427b7f296e655b81bea92d804532b1d"
     end
     on_arm do
-      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.81/tndl-0.1.81-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "f16f24288db57a62e5de63e8db786623197b40ae6a8286dad4ca608a80a98695"
+      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.82/tndl-0.1.82-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "46ac4c350eb08a66bc413a2e6aac6128bb1c03d88bd9316cfbebaeb3e93dcc2e"
     end
   end
 
