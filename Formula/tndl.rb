@@ -1,28 +1,28 @@
 class Tndl < Formula
   desc "Threading Needles platform CLI and MCP bridge"
   homepage "https://tndl.ai"
-  version "0.1.86"
+  version "0.1.87"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.86/tndl-0.1.86-aarch64-apple-darwin.tar.gz"
-      sha256 "1d043fb36123e6170627eca53668f0a77db6977a4bd6f8a30b571aac25b2295c"
+      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.87/tndl-0.1.87-aarch64-apple-darwin.tar.gz"
+      sha256 "e734fd32a1cc004c483e5514f96b658ea0a8d6ba62f84e1a96eb71f1353a4c26"
     end
     on_intel do
-      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.86/tndl-0.1.86-x86_64-apple-darwin.tar.gz"
-      sha256 "a12110c9794db9c57d57a704220db635f137d067d35642cbeee72b0f4d8189b9"
+      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.87/tndl-0.1.87-x86_64-apple-darwin.tar.gz"
+      sha256 "ac86cf780e9cff49d04590f1720c33fb53813019a0f4e191e3efc23109f174a5"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.86/tndl-0.1.86-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "90ad92190fb082f933a066f27f49d2e712fb985b8c6159b5b91f4d966c9f6a30"
+      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.87/tndl-0.1.87-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "750ee7da3550e6415ac5ec9b302df574e0635809f81131a702b42fee47e986d8"
     end
     on_arm do
-      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.86/tndl-0.1.86-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b04c66508a619d1263ae52f9c7d03718f6b41229315517bd1e375c6b93b698b7"
+      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.87/tndl-0.1.87-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "a3ef6b4bc1ddb4086ac3c76c74268ee555502ec66c1d65c13c936f8055de5610"
     end
   end
 
