@@ -1,28 +1,28 @@
 class Tndl < Formula
   desc "Threading Needles platform CLI and MCP bridge"
   homepage "https://tndl.ai"
-  version "0.1.96"
+  version "0.1.97"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.96/tndl-0.1.96-aarch64-apple-darwin.tar.gz"
-      sha256 "3559111515ba5cbc5914adaaaa6f3f77c39134ef953cab6ab930d2ab580e0d44"
+      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.97/tndl-0.1.97-aarch64-apple-darwin.tar.gz"
+      sha256 "23c9904333750866998df3bd22178141444b45023d92250c39c07b54248fba96"
     end
     on_intel do
-      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.96/tndl-0.1.96-x86_64-apple-darwin.tar.gz"
-      sha256 "1f5e77e0bc1289a9472d9a86ac05e83dc1cbcaf27f753bc42855824dfda80a17"
+      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.97/tndl-0.1.97-x86_64-apple-darwin.tar.gz"
+      sha256 "e2b15b72948bbaabaa606d53a7188ca80e6f544fbb948ccbada0e3eefa886b18"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.96/tndl-0.1.96-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e0b0f2c46f94628cd5ec5248d89f563e0862c84fee8e79623c7f18d20b8453d9"
+      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.97/tndl-0.1.97-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "a568138ec4487f2dd7514f1e7107daa22b4f9094508ebe26fdd262670bc14584"
     end
     on_arm do
-      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.96/tndl-0.1.96-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "2f5fb0c51d83968d4d2ccf0f047cddab6e41435599a1e13058d8dd707fd4bd31"
+      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.97/tndl-0.1.97-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "18960210467fbeace6bec47d3870dcd837e354f3048188d491f8c6876d524765"
     end
   end
 
