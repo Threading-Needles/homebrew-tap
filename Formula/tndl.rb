@@ -1,28 +1,28 @@
 class Tndl < Formula
   desc "Threading Needles platform CLI and MCP bridge"
   homepage "https://tndl.ai"
-  version "0.1.98"
+  version "0.1.99"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.98/tndl-0.1.98-aarch64-apple-darwin.tar.gz"
-      sha256 "05443fb13ec726fec7e3e5a53a29f038e8083c87865baaaa54822beb7c2bf65d"
+      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.99/tndl-0.1.99-aarch64-apple-darwin.tar.gz"
+      sha256 "8ce856a32a9d8ca24c41721f240ab0ca4b3ccb3902dc50774dbf790b48b5962e"
     end
     on_intel do
-      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.98/tndl-0.1.98-x86_64-apple-darwin.tar.gz"
-      sha256 "545d1f0507f97dfc5feebb6ada7940269336b32b0cf2229fdcba266c3b711a9e"
+      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.99/tndl-0.1.99-x86_64-apple-darwin.tar.gz"
+      sha256 "95b2d0ef09a0b80ebe4ca4d6ef7863c836db61415fcdc236da4660771b669689"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.98/tndl-0.1.98-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "902cd14df49c2cb8df3217e44aeb1c41c63dc37207e2b532f9dc1210f09dead7"
+      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.99/tndl-0.1.99-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "d6f89ba341e0f0005c3e23554fd421ca812bdea5e931cbe5bee9ce8c705524cd"
     end
     on_arm do
-      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.98/tndl-0.1.98-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "23ea959b62006d5b88f3c62d066acd75f5ae564b996637796240c1dfb2bd869d"
+      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.99/tndl-0.1.99-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "109af482b7273eda1883621b5137cd42a7f3d457c8922203eb86d2cf1b7cad25"
     end
   end
 
