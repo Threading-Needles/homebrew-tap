@@ -1,28 +1,28 @@
 class Tndl < Formula
   desc "Threading Needles platform CLI and MCP bridge"
   homepage "https://tndl.ai"
-  version "0.1.105"
+  version "0.1.106"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.105/tndl-0.1.105-aarch64-apple-darwin.tar.gz"
-      sha256 "c832fa67862c1d86fcecbdf405faf4d3b4833475a85c836c09a05af1280d2c0d"
+      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.106/tndl-0.1.106-aarch64-apple-darwin.tar.gz"
+      sha256 "2e60a84ee7a9b810a309ce5b81a12f6aed044a37ff17e0b1e5eca496520dec1c"
     end
     on_intel do
-      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.105/tndl-0.1.105-x86_64-apple-darwin.tar.gz"
-      sha256 "02d740d10f1a9a7e862025f7284660bb9f19e5899ecf33789d59920fe4858edc"
+      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.106/tndl-0.1.106-x86_64-apple-darwin.tar.gz"
+      sha256 "e8618b2187cb0686fcc04f8a829ac8cf01b8b1de413f0e4a864a8219a01c7914"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.105/tndl-0.1.105-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e4ea5d3bf13e792c3df2920fd99bd2c8014a08dceea120970fe3096ffb1e4760"
+      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.106/tndl-0.1.106-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "a2eb62e023ec76a85204075ac315ea25ee447b4295e220863e19a9c8163cdea6"
     end
     on_arm do
-      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.105/tndl-0.1.105-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "bf7d9f308ca0ac685a82673ceb9491f885daa66470b512a341eb4abcd9a70be3"
+      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.106/tndl-0.1.106-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "f32523f6edcb78934d02ef1c5c8d6d0ca8215309b94e5cd7847a1adf655197df"
     end
   end
 
