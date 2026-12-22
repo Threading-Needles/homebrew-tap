@@ -1,28 +1,28 @@
 class Tndl < Formula
   desc "Threading Needles platform CLI and MCP bridge"
   homepage "https://tndl.ai"
-  version "0.1.118"
+  version "0.1.119"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.118/tndl-0.1.118-aarch64-apple-darwin.tar.gz"
-      sha256 "7d59a02c57c0b04ccd6189a4cd5f0db76ee5c1e7fa5a253518e813161b0b1800"
+      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.119/tndl-0.1.119-aarch64-apple-darwin.tar.gz"
+      sha256 "9f4860e3ecc3321abe80d536cf98f66cd0fe811c2b0c2e39ec7389ce25f5cf17"
     end
     on_intel do
-      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.118/tndl-0.1.118-x86_64-apple-darwin.tar.gz"
-      sha256 "2cf11d931dd0805360254a29a929f970598d3d7dea7263a3197721e097119838"
+      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.119/tndl-0.1.119-x86_64-apple-darwin.tar.gz"
+      sha256 "8728ee6523d83590ee758183fc4312fe580e5afb755a43fea6c284f351c80250"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.118/tndl-0.1.118-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "74321f5fe712f29e73fa719e962be01b85671172f835a7a1b637b407c111bb7b"
+      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.119/tndl-0.1.119-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "78f033540d0ddb06c64509e9e4797ac72ca4b57c06e38e095928605033a32120"
     end
     on_arm do
-      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.118/tndl-0.1.118-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "72fe2834e997e54cbd7c846a8d369bf55fa4ebca584058279881db4cb837d953"
+      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.119/tndl-0.1.119-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "3d5c45939bcd38687b03a6216842affa61e103138f0a876846f51fdfe181e060"
     end
   end
 
