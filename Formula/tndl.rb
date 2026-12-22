@@ -1,28 +1,28 @@
 class Tndl < Formula
   desc "Threading Needles platform CLI and MCP bridge"
   homepage "https://tndl.ai"
-  version "0.1.116"
+  version "0.1.117"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.116/tndl-0.1.116-aarch64-apple-darwin.tar.gz"
-      sha256 "ea1146caedf315a05e8fb63a2aeb436e6b4ec4158209b8f057a74f2e8dfcf021"
+      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.117/tndl-0.1.117-aarch64-apple-darwin.tar.gz"
+      sha256 "494ec6c8bac44f88e8180b887a23580984fedadcd728109e5f12b55e04711592"
     end
     on_intel do
-      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.116/tndl-0.1.116-x86_64-apple-darwin.tar.gz"
-      sha256 "fa36bd99e64f36c4a628df0d560f7b962351541dab476fb6f69a7ef610a2ce30"
+      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.117/tndl-0.1.117-x86_64-apple-darwin.tar.gz"
+      sha256 "1b08c69cfdbb5428f5f6baea8a366c5dbfff9841e8a27a0447893d101acb5b7f"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.116/tndl-0.1.116-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "2b1ae71dfd5769a4fa3d357c5b71fbcc79df9d43283c7e09ead34d1b8b8e76a7"
+      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.117/tndl-0.1.117-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b9915811d8689b65027305a07382076b20b2f5d37d31237d9baf45680198c097"
     end
     on_arm do
-      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.116/tndl-0.1.116-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1464913c7538b90e74f867e4199a059f2cf77569a73c1b75756948530d1f0268"
+      url "https://github.com/Threading-Needles/homebrew-tap/releases/download/tndl-v0.1.117/tndl-0.1.117-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "32a09596f2a1bb2141f4b8b3063aad16d3611ba26ab77d030d9ad773425b4a28"
     end
   end
 
